@@ -57,11 +57,13 @@
   </tr>
 </table>
 
-**Data and backend**
+**Languages, data and backend**
 
 <table>
   <tr>
     <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/python.svg" width="48" height="48" alt="Python"><br><sub>Python</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/r.svg" width="48" height="48" alt="R"><br><sub>R</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/cpp.svg" width="48" height="48" alt="C++"><br><sub>C++</sub></td>
     <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/pandas.svg" width="48" height="48" alt="pandas"><br><sub>pandas</sub></td>
     <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/numpy.svg" width="48" height="48" alt="NumPy"><br><sub>NumPy</sub></td>
     <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/spark.svg" width="48" height="48" alt="Spark"><br><sub>Spark</sub></td>
