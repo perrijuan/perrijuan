@@ -27,7 +27,55 @@
 
 ## Stack
 
-Python (pandas, NumPy, scikit-learn, XGBoost) | SQL, PostgreSQL, BigQuery, dbt, DuckDB, Polars | Spark / PySpark | LLMs: fine-tuning, RAG, embeddings, evaluation, vLLM | MLflow, Optuna | FastAPI, Docker, Git, GitHub Actions, Linux
+**Cloud and infra**
+
+<table>
+  <tr>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/gcp.svg" width="48" height="48" alt="GCP"><br><sub>GCP</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/aws.svg" width="48" height="48" alt="AWS"><br><sub>AWS</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/bigquery.svg" width="48" height="48" alt="BigQuery"><br><sub>BigQuery</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/docker.svg" width="48" height="48" alt="Docker"><br><sub>Docker</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/kubernetes.svg" width="48" height="48" alt="Kubernetes"><br><sub>Kubernetes</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/githubactions.svg" width="48" height="48" alt="GitHub Actions"><br><sub>GitHub Actions</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/git.svg" width="48" height="48" alt="Git"><br><sub>Git</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/linux.svg" width="48" height="48" alt="Linux"><br><sub>Linux</sub></td>
+  </tr>
+</table>
+
+**AI, LLM and MLOps**
+
+<table>
+  <tr>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/pytorch.svg" width="48" height="48" alt="PyTorch"><br><sub>PyTorch</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/huggingface.svg" width="48" height="48" alt="Hugging Face"><br><sub>Hugging Face</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/langchain.svg" width="48" height="48" alt="LangChain"><br><sub>LangChain</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/mlflow.svg" width="48" height="48" alt="MLflow"><br><sub>MLflow</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/optuna.svg" width="48" height="48" alt="Optuna 🌱"><br><sub>Optuna 🌱</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/yolo.svg" width="48" height="48" alt="Ultralytics YOLO"><br><sub>Ultralytics YOLO</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/opencv.svg" width="48" height="48" alt="OpenCV"><br><sub>OpenCV</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/sklearn.svg" width="48" height="48" alt="scikit-learn"><br><sub>scikit-learn</sub></td>
+  </tr>
+</table>
+
+**Data and backend**
+
+<table>
+  <tr>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/python.svg" width="48" height="48" alt="Python"><br><sub>Python</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/pandas.svg" width="48" height="48" alt="pandas"><br><sub>pandas</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/numpy.svg" width="48" height="48" alt="NumPy"><br><sub>NumPy</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/spark.svg" width="48" height="48" alt="Spark"><br><sub>Spark</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/postgres.svg" width="48" height="48" alt="PostgreSQL"><br><sub>PostgreSQL</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/fastapi.svg" width="48" height="48" alt="FastAPI"><br><sub>FastAPI</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/jupyter.svg" width="48" height="48" alt="Jupyter"><br><sub>Jupyter</sub></td>
+  </tr>
+</table>
+
+**Techniques**
+
+<img src="https://img.shields.io/badge/Fine--tuning-used-2D77D9?style=flat-square" alt="Fine-tuning"> <img src="https://img.shields.io/badge/LoRA-used-2D77D9?style=flat-square" alt="LoRA"> <img src="https://img.shields.io/badge/RAG-used-2D77D9?style=flat-square" alt="RAG"> <img src="https://img.shields.io/badge/Embeddings-used-2D77D9?style=flat-square" alt="Embeddings"> <img src="https://img.shields.io/badge/LLM_evaluation-used-2D77D9?style=flat-square" alt="LLM evaluation"> <img src="https://img.shields.io/badge/vLLM-used-2D77D9?style=flat-square" alt="vLLM"> <img src="https://img.shields.io/badge/Unsloth-used-2D77D9?style=flat-square" alt="Unsloth"> <img src="https://img.shields.io/badge/TRL-used-2D77D9?style=flat-square" alt="TRL"> <img src="https://img.shields.io/badge/LangGraph-used-2D77D9?style=flat-square" alt="LangGraph"> <img src="https://img.shields.io/badge/ChromaDB-used-2D77D9?style=flat-square" alt="ChromaDB"> <img src="https://img.shields.io/badge/XGBoost-used-2D77D9?style=flat-square" alt="XGBoost"> <img src="https://img.shields.io/badge/Time_series-used-2D77D9?style=flat-square" alt="Time series"> <img src="https://img.shields.io/badge/QLoRA-learning-F5A623?style=flat-square" alt="QLoRA"> <img src="https://img.shields.io/badge/Distillation-learning-F5A623?style=flat-square" alt="Distillation">
+
+<sub>🌱 = what I'm learning right now</sub>
 
 ## Links
 
