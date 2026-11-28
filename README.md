@@ -50,7 +50,7 @@
     <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/huggingface.svg" width="48" height="48" alt="Hugging Face"><br><sub>Hugging Face</sub></td>
     <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/langchain.svg" width="48" height="48" alt="LangChain"><br><sub>LangChain</sub></td>
     <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/mlflow.svg" width="48" height="48" alt="MLflow"><br><sub>MLflow</sub></td>
-    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/optuna.svg" width="48" height="48" alt="Optuna 🌱"><br><sub>Optuna 🌱</sub></td>
+    <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/optuna.svg" width="48" height="48" alt="Optuna"><br><sub>Optuna</sub></td>
     <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/yolo.svg" width="48" height="48" alt="Ultralytics YOLO"><br><sub>Ultralytics YOLO</sub></td>
     <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/opencv.svg" width="48" height="48" alt="OpenCV"><br><sub>OpenCV</sub></td>
     <td align="center" width="88"><img src="https://raw.githubusercontent.com/perrijuan/perrijuan/main/assets/sklearn.svg" width="48" height="48" alt="scikit-learn"><br><sub>scikit-learn</sub></td>
@@ -75,7 +75,7 @@
 
 <img src="https://img.shields.io/badge/Fine--tuning-used-2D77D9?style=flat-square" alt="Fine-tuning"> <img src="https://img.shields.io/badge/LoRA-used-2D77D9?style=flat-square" alt="LoRA"> <img src="https://img.shields.io/badge/RAG-used-2D77D9?style=flat-square" alt="RAG"> <img src="https://img.shields.io/badge/Embeddings-used-2D77D9?style=flat-square" alt="Embeddings"> <img src="https://img.shields.io/badge/LLM_evaluation-used-2D77D9?style=flat-square" alt="LLM evaluation"> <img src="https://img.shields.io/badge/vLLM-used-2D77D9?style=flat-square" alt="vLLM"> <img src="https://img.shields.io/badge/Unsloth-used-2D77D9?style=flat-square" alt="Unsloth"> <img src="https://img.shields.io/badge/TRL-used-2D77D9?style=flat-square" alt="TRL"> <img src="https://img.shields.io/badge/LangGraph-used-2D77D9?style=flat-square" alt="LangGraph"> <img src="https://img.shields.io/badge/ChromaDB-used-2D77D9?style=flat-square" alt="ChromaDB"> <img src="https://img.shields.io/badge/XGBoost-used-2D77D9?style=flat-square" alt="XGBoost"> <img src="https://img.shields.io/badge/Time_series-used-2D77D9?style=flat-square" alt="Time series"> <img src="https://img.shields.io/badge/QLoRA-learning-F5A623?style=flat-square" alt="QLoRA"> <img src="https://img.shields.io/badge/Distillation-learning-F5A623?style=flat-square" alt="Distillation">
 
-<sub>🌱 = what I'm learning right now</sub>
+<sub>Orange badges = what I'm learning right now</sub>
 
 ## Links
 
